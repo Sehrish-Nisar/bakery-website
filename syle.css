@@ -1,0 +1,636 @@
+/* Navbar Css Start */
+body{
+    
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: white;
+    
+
+}
+.container-fluid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    
+   
+}
+.navbar{
+    padding: 5px 15px;
+    height: 60px;
+   
+    
+}
+.navbar.navbar{
+     background-color: rgb(54, 35, 35);
+    
+}
+.navbar-brand{
+    padding: 0%;
+   
+}
+.cakelogo{
+   height: 100px;
+   width: 100px;
+   
+   
+}
+.navbar-nav .nav-link{
+    padding: 5px 10px;
+    line-height: 1.2;
+     color: white !important;
+}
+/* Navbar Css End */
+/*    
+Section 1 Css Start */
+
+.bannerimg{
+    position: relative;
+    width: 500px;
+    height: 400px;
+    margin-left: 950px;
+    top: 30px;
+}
+
+h1{
+    position: relative;
+    bottom:  220px;
+    font-size: 80px;
+    left: 130px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+ 
+h6{
+     position: relative;
+    bottom:  200px;
+    font-size: 18px;
+    left: 190px;
+}
+/* Section 1 Css End */
+
+/* Section 2 Css Start */
+.aboutuscontainer{
+    height: 550px;
+   background-color: burlywood;
+}
+
+.abus{
+    position: relative;
+    top: 50px;
+    margin-left: 810px;
+
+}
+
+.abusimg{
+    position: relative;
+    height: 390px;
+    width: 500px;
+    border-radius: 150%;
+    bottom: 30px;
+    
+}
+.abdesc{
+    position: relative;
+    text-align: center;
+     bottom:  290px;
+    margin-left: 250px;
+}
+/* Section 2 Css End */
+
+/* Section 3 Css Start */
+h2{
+    margin-top: 30px;
+    margin-left: 30px;
+    text-align: center;
+}
+
+
+.card{
+    border-radius: 30px;
+    border: 2px solid bisque;
+    width: 20rem;
+    margin-top: 100px;
+    background-color: burlywood;
+}
+
+.cardimg{
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.cardscontainer{
+    background-color: rgb(54, 35, 35);
+    height: 1000px;
+    margin-top: 50px;
+    
+}
+/* Section 3 Css End */
+
+/* Section 4 Css Start */
+
+.cardscontainer2{
+     background-color: rgb(54, 35, 35);
+    height: 900px;
+    margin-top: 50px;
+    
+}
+.card2{
+     border-radius: 30px;
+    border: 2px solid bisque;
+    width: 20rem;
+    margin-top: 30px;
+    background-color: burlywood;
+     height: 330px;
+}
+/* Section 4 Css End */
+
+/* Footer Css Start */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 20px 10px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-box {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-box h2,
+.footer-box h3 {
+  color:yellow
+}
+
+.footer-box p,
+.footer-box a {
+  color: #ccc;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box ul li {
+  margin: 8px 0;
+}
+
+.footer-box a:hover {
+  color: #ff4d00;
+}
+
+.social a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #ccc;
+}
+
+.social a:hover {
+  color: #ff4d00;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #333;
+  font-size: 13px;
+  color: #aaa;
+}
+
+#cart-icon{
+    position: relative;
+    font-size: 28px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.cart-value{
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    border: 2px solid white;
+}
+/* Footer Css End */
+
+
+/* ===== RESPONSIVE CSS START ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    min-height: 60px;
+    height: auto;
+}
+
+.container-fluid {
+    flex-wrap: wrap;
+}
+
+.cakelogo {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+#cart-icon {
+    color: white;
+    margin-left: 15px;
+    flex-shrink: 0;
+}
+
+.cart-item {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+}
+
+/* Home Banner */
+.bannerimg {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+section:first-of-type > div > div {
+    position: relative;
+}
+
+section:first-of-type h1 {
+    max-width: 55%;
+}
+
+section:first-of-type h6 {
+    max-width: 50%;
+}
+
+/* About Us */
+.aboutuscontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    height: auto;
+    min-height: 550px;
+}
+
+.abus {
+    position: static;
+    margin: 0;
+    text-align: center;
+}
+
+.abusimg {
+    position: static;
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+}
+
+.abdesc {
+    position: static;
+    margin: 0;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.abdesc br {
+    display: none;
+}
+
+/* Cards */
+.cardscontainer,
+.cardscontainer2 {
+    height: auto;
+    padding: 20px 10px 40px;
+}
+
+.card,
+.card2 {
+    width: 100%;
+    max-width: 18rem;
+    margin: 20px auto;
+}
+
+.cardimg {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* Footer */
+.footer-container {
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    min-width: 200px;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 991px) {
+
+    .navbar {
+        padding: 5px 15px;
+    }
+
+    .navbar-collapse {
+        background-color: rgb(54, 35, 35);
+        padding: 15px;
+        z-index: 1000;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px;
+    }
+
+    .bannerimg {
+        width: 45%;
+        height: 300px;
+        margin-right: 4%;
+    }
+
+    section:first-of-type h1 {
+        left: 5%;
+        top: 70px;
+        bottom: auto;
+        font-size: 50px;
+    }
+
+    section:first-of-type h6 {
+        left: 6%;
+        top: 210px;
+        bottom: auto;
+        font-size: 15px;
+    }
+
+    .card,
+    .card2 {
+        max-width: 16rem;
+    }
+
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 576px) {
+
+    .cakelogo {
+        width: 65px;
+        height: 65px;
+    }
+
+    #cart-icon {
+        font-size: 23px;
+        margin-right: 10px;
+    }
+
+    /* Banner */
+    .bannerimg {
+        width: 90%;
+        height: 230px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    section:first-of-type > div > div {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    section:first-of-type h1 {
+        position: static;
+        max-width: 100%;
+        text-align: center;
+        font-size: 38px;
+        margin: 15px 0;
+    }
+
+    section:first-of-type h6 {
+        position: static;
+        max-width: 100%;
+        text-align: center;
+        font-size: 14px;
+        margin: 10px;
+    }
+
+    section:first-of-type h6 br {
+        display: none;
+    }
+
+    /* About */
+    .aboutuscontainer {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        padding: 25px 15px;
+    }
+
+    .abus {
+        position: static;
+        margin: 10px;
+    }
+
+    .abusimg {
+        width: 100%;
+        max-width: 320px;
+        height: 250px;
+    }
+
+    .abdesc {
+        position: static;
+        margin: 10px;
+        font-size: 14px;
+    }
+
+    /* Product Cards */
+    .cardscontainer,
+    .cardscontainer2 {
+        height: auto;
+        padding: 15px;
+    }
+
+    .card,
+    .card2 {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px auto;
+    }
+
+    .cardimg {
+        height: 200px;
+    }
+
+    .container .row > div {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .footer-box {
+        min-width: 0;
+    }
+
+    .footer-box h2 {
+        font-size: 20px;
+    }
+
+}
+
+/* Very Small Screens */
+@media screen and (max-width: 380px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    section:first-of-type h1 {
+        font-size: 32px;
+    }
+
+    .cardimg {
+        height: 180px;
+    }
+
+}
+
+/* ===== RESPONSIVE CSS END ===== */
+
+
+/* Cart Design */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 2000;
+}
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 380px;
+    max-width: 100%;
+    height: 100vh;
+    background: white;
+    padding: 20px;
+    z-index: 2001;
+    transform: translateX(100%);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-panel.open {
+    transform: translateX(0);
+}
+
+.cart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-close {
+    font-size: 30px;
+    border: none;
+    background: none;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px 0;
+}
+
+.cart-row {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+}
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.qty-controls button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    padding: 12px;
+    background: rgb(54, 35, 35);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.toast-message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgb(54, 35, 35);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: none;
+    z-index: 3000;
+}
+
+.toast-message.show {
+    display: block;
+}
